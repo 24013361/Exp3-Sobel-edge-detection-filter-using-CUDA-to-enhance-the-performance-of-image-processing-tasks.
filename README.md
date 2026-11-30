@@ -1,9 +1,9 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
 
-<h3>DEEPAK KUMAR V</h3>
-<h3>212224240029</h3>
+<h3>NAME:DEEPAK KUMAR V</h3>
+<h3>Reg.No:212224240029</h3>
 <h3>EX. NO:3</h3>
-<h3>23-11-2026</h3>
+<h3>DATE:23-11-2026</h3>
 <h3>AIM:</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
