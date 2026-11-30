@@ -1,9 +1,9 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
 <h3>AIM:</h3>
-<h3>ENTER YOUR NAME</h3>
-<h3>ENTER YOUR REGISTER NO</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
+<h3>DEEPAK KUMAR V</h3>
+<h3>212224240029</h3>
+<h3>EX. NO:3</h3>
+<h3>23-11-2026</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
 Experiment Details:
@@ -276,14 +276,31 @@ plt.show()
 
 
 ## RESULT:
-Thus the program has been executed by using CUDA to ________________.
+**RESULT:**
+Thus, the program has been executed using CUDA to implement the Sobel edge detection filter on the GPU. The input image was converted into grayscale, and its edges were detected using parallel processing. The resulting edge-detected image was obtained and displayed.
 
 Questions:
 
-What challenges did you face while implementing the Sobel filter for color images?
-How did changing the block size influence the performance of your CUDA implementation?
-What were the differences in output between the CUDA and CPU implementations? Discuss any discrepancies.
-Suggest potential optimizations for improving the performance of the Sobel filter.
+1. What challenges did you face while implementing the Sobel filter for color images?**
+
+The main challenges were converting color images into grayscale, managing GPU memory and handling boundary pixels to avoid out-of-bounds memory access.
+
+2. How did changing the block size influence the performance of your CUDA implementation?**
+
+Block size affects GPU thread utilization and execution time. An appropriate block size, such as 16×16, can provide efficient parallel processing. However, the optimal block size depends on the GPU and image dimensions.
+
+3. What were the differences in output between the CUDA and CPU implementations? Discuss any discrepancies.**
+
+Both implementations are expected to produce similar edge-detected images. Minor differences may occur due to rounding, gradient calculations and boundary handling. GPU processing can be faster for larger images.
+
+4. Suggest potential optimizations for improving the performance of the Sobel filter.**
+
+- Use shared memory to reduce global memory access.
+- Optimize thread block and grid sizes.
+- Use constant memory for Sobel kernels.
+- Minimize CPU-to-GPU data transfers.
+- Ensure efficient memory access patterns.
+
 
 Deliverables:
 
